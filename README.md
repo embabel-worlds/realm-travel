@@ -54,6 +54,12 @@ web-search capability.
 Accommodation search uses the `mcp/openbnb-mcp` Docker MCP server (no
 official OpenAPI spec exists). Requires Docker.
 
+Worlds starts MCP servers only from the owner's own configuration, not from a
+realm, so this realm's `mcp/travel-tools.yml` is not started for you. To use
+Airbnb search, copy that file into your world's `config/mcp/` folder. It runs
+the `mcp/openbnb-mcp` image from Docker Hub through your Docker, so read it
+first and pin the image to a digest if you want to know exactly what runs.
+
 ## Migration history
 
 - **0.3.0** — Maps migrated from MCP (`mcp/google-maps` Docker) to
